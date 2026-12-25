@@ -69,8 +69,7 @@ upi-pulse-databricks/
 │   ├── 02_silver.sql
 │   ├── 03_gold.sql
 │   ├── 04_metric_views.sql
-├── agent/
-│   ├── agent.py
+├── upi_agent.ipynb
 ├──upi_chat_app_v2/
 │   ├── app.py
 │   ├── app.yaml
