@@ -64,29 +64,17 @@ Data files are **not** included in this repo. Download them from Kaggle.
 upi-pulse-databricks/
 ├── README.md
 ├── LICENSE
-├── sql/
-│   ├── 00_setup.sql            # catalog, schema, volume
+├── upi_pipeline/            # catalog, schema, volume
 │   ├── 01_bronze.sql
 │   ├── 02_silver.sql
 │   ├── 03_gold.sql
 │   ├── 04_metric_views.sql
-│   ├── 05_comments.sql
-│   ├── 06_governance.sql       # tags and grants
-│   ├── 07_uc_function.sql      # volume_growth
-│   └── 08_ai_narrative.sql     # optional
 ├── agent/
 │   ├── agent.py
-│   ├── log_and_deploy.py       # logging + agents.deploy
-│   ├── eval_data.json
-│   └── run_eval.py
-├── app/
+├──upi_chat_app_v2/
 │   ├── app.py
 │   ├── app.yaml
-│   └── requirements.txt
-├── docs/
-│   ├── architecture.png
-│   ├── lineage.png
-│   └── writeup.md              # decisions and limitations
+│   └── requirements.txt           
 └── .gitignore
 ```
 
@@ -158,4 +146,4 @@ Code released under the MIT licence (see `LICENSE`). Data remains under its orig
 
 ## Author
 
-<Your name> · [LinkedIn](<link>) · [YouTube](<link>)
+<your Sandeep Balaji> · [LinkedIn](<link>) · [YouTube](<link>)
