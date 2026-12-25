@@ -1,0 +1,6 @@
+command: ["streamlit", "run", "app.py"]
+env:
+  - name: ENDPOINT_NAME
+    valueFrom: serving-endpoint
+  - name: WAREHOUSE_ID
+    valueFrom: sql-warehouse
