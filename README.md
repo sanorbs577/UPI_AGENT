@@ -145,4 +145,4 @@ Code released under the MIT licence (see `LICENSE`). Data remains under its orig
 
 ## Author
 
-<your Sandeep Balaji> · [LinkedIn](https://www.linkedin.com/in/sandeep-balaji-662486259/) · [YouTube](https://youtu.be/OIK41_3fBHE)
+<Sandeep Balaji> · [LinkedIn](https://www.linkedin.com/in/sandeep-balaji-662486259/) · [YouTube](https://youtu.be/OIK41_3fBHE)
