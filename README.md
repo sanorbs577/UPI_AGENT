@@ -4,7 +4,7 @@ An end-to-end data engineering and AI project on **Databricks Free Edition**: ra
 
 > Independent learning project. Not affiliated with or endorsed by Databricks, NPCI, PhonePe, RBI or Kaggle. Not financial advice. AI answers may contain errors.
 
-**Demo video:** <YouTube link>
+**Demo video:** <YouTube https://youtu.be/OIK41_3fBHE>
 
 ---
 
@@ -145,4 +145,4 @@ Code released under the MIT licence (see `LICENSE`). Data remains under its orig
 
 ## Author
 
-<your Sandeep Balaji> · [LinkedIn](<link>) · [YouTube](<link>)
+<your Sandeep Balaji> · [LinkedIn](https://www.linkedin.com/in/sandeep-balaji-662486259/) · [YouTube](https://youtu.be/OIK41_3fBHE)
